@@ -1,2 +1,0 @@
-# Programming-Lab
-Programming labs
